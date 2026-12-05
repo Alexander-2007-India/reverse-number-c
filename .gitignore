@@ -1,0 +1,5 @@
+*.exe
+*.out
+*.o
+reverse_number
+.DS_Store
